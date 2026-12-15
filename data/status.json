@@ -1,26 +1,26 @@
 {
  "bills": {
-  "checked_at": "2026-12-14T23:22:32Z",
+  "checked_at": "2026-12-15T17:01:56Z",
   "error": "",
   "last_changed": "2026-12-13T13:51:07Z",
-  "last_success": "2026-12-14T23:22:32Z",
+  "last_success": "2026-12-15T17:01:56Z",
   "note": "0 bill records fetched, 0 failed, 214 kept",
   "ok": true
  },
  "fec": {
-  "checked_at": "2026-12-14T23:22:32Z",
+  "checked_at": "2026-12-15T17:01:56Z",
   "error": "",
-  "last_changed": "2026-12-14T23:22:32Z",
-  "last_success": "2026-12-14T23:22:32Z",
+  "last_changed": "2026-12-15T17:01:56Z",
+  "last_success": "2026-12-15T17:01:56Z",
   "note": "2606 statutory 2026 House and Senate candidates",
   "ok": true
  },
  "rollcalls": {
-  "checked_at": "2026-12-14T23:22:32Z",
+  "checked_at": "2026-12-15T17:01:56Z",
   "error": "",
-  "last_changed": "2026-12-13T13:51:07Z",
-  "last_success": "2026-12-14T23:22:32Z",
-  "note": "Voteview files unchanged",
+  "last_changed": "2026-12-15T17:01:56Z",
+  "last_success": "2026-12-15T17:01:56Z",
+  "note": "556 members, 258 contested final votes on bills",
   "ok": true
  }
 }
